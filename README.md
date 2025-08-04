@@ -1,4 +1,3 @@
-```markdown
 # Background Removal Microservice (AWS Lambda + HTTP API + HMAC Authorizer)
 
 This project provides a **serverless background removal** service using `rembg` inside a containerized AWS Lambda, protected by a lightweight **HMAC+timestamp+body-hash authorizer**. The design aims to be low-cost / free-tier friendly while delivering authenticity and freshness guarantees.
@@ -246,10 +245,3 @@ On success, you receive the background-removed PNG. On errors, check status and 
 * Lambda free tier covers significant usage; small workloads likely stay free.
 * Authorization avoids wasted invocations from unauthorized callers.
 * HTTP API v2 is cost-efficient compared to REST APIs.
-
----
-
-## License
-
-Specify your license here (e.g., MIT).
-```
