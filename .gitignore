@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+*.pyo
+*.pyd
+env/
+venv/
+*.sqlite3
+
+# Byte-compiled / cache
+*.cache/
+*.pytest_cache/
+
+# AWS SAM / local credentials (if any)
+.aws-sam/
+.aws/
+
+# Docker
+*.tar
+*.log
+docker-compose.override.yml
+.env
+
+# VSCode
+.vscode/
+
+# IDEs
+*.swp
+*~
+.idea/
+
+# Output files
+out.png
+
+# Git
+.DS_Store

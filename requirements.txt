@@ -1,0 +1,4 @@
+numpy==1.25.2
+rembg==2.0.67
+pillow
+onnxruntime==1.15.1
